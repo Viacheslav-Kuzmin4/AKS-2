@@ -1,0 +1,22 @@
+mvn archetype:generate -DgroupId=com.example -DartifactId=my-spring-app -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
+createdb -U appuser bakery
+ALTER DATABASE bakery OWNER TO "user";
+C:\Users\95384\Desktop\АКС\2\my-spring-app>psql -h localhost -U appuser -d appdb
+SET client_encoding = 'UTF8';
+appdb=> \i db/init.sql
+DROP TABLE
+DROP TABLE
+DROP TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 4
+INSERT 0 9
+INSERT 0 5
+appdb=>
+appdb=> \q
+mvn clean package
+C:\Users\95384\Desktop\АКС\2\my-spring-app>mvn spring-boot:run
+C:\Users\95384\Desktop\АКС\2\my-spring-app>
+
+http://localhost:8080/
